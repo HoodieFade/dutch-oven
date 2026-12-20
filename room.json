@@ -1,0 +1,8 @@
+{
+  "room": { "width_m": 3.6, "length_m": 4.2 },
+  "bed": { "width_m": 1.6, "center_m": [1.8, 1.15], "turn_deg": 0 },
+  "she_sleeps": "right",
+  "windows": [{ "wall": "right", "center_m": 2.4 }],
+  "doors": [{ "wall": "bottom", "center_m": 0.8 }],
+  "fart_ml": "usual"
+}
