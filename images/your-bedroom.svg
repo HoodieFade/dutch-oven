@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 760" role="img" aria-label="Map of the bedroom with every way out" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif">
+<defs><radialGradient id="gas"><stop offset="0" stop-color="#ffe45c"/><stop offset=".45" stop-color="#ff7a1f" stop-opacity=".85"/><stop offset="1" stop-color="#b5179e" stop-opacity="0"/></radialGradient></defs>
+<rect width="1060" height="760" rx="16" fill="#071426"/>
+<text x="50" y="62" font-size="34" font-weight="700" fill="#ffffff" text-anchor="start">Her way out of your bedroom</text>
+<text x="50" y="94" font-size="19" font-weight="400" fill="#cfe2f7" text-anchor="start">3.6 x 4.2 m, vulnerability 41 out of 100, 10,000 simulated nights</text>
+<rect x="70" y="130" width="480" height="560" rx="0" fill="#0c2238" stroke="#8fb7dd" stroke-width="6"/>
+<g transform="translate(310 283.3) rotate(0)">
+<rect x="-106.7" y="-153.3" width="213.3" height="13.3" rx="5.3" fill="#4f86b8"/>
+<rect x="-106.7" y="-140" width="213.3" height="293.3" rx="8" fill="#dfeafa"/>
+<rect x="-84" y="-129.3" width="72" height="45.3" rx="16" fill="#ffffff"/>
+<circle cx="-48" cy="-102.7" r="16" fill="#4f8fd0"/>
+<rect x="12" y="-129.3" width="72" height="45.3" rx="16" fill="#ffffff"/>
+<circle cx="48" cy="-102.7" r="16" fill="#ff5c93"/>
+<rect x="-106.7" y="-73.3" width="213.3" height="226.7" rx="10.7" fill="#a9c4e4"/>
+<ellipse cx="-38.4" cy="0" rx="61.3" ry="66.7" fill="url(#gas)"/></g>
+<text x="262" y="383.3" font-size="17" font-weight="700" fill="#0b2038" text-anchor="middle">him</text>
+<text x="358" y="383.3" font-size="17" font-weight="700" fill="#0b2038" text-anchor="middle">her</text>
+<line x1="550" y1="383.3" x2="550" y2="516.7" stroke="#5fd4ff" stroke-width="12" stroke-linecap="round"/>
+<text x="536" y="530.7" font-size="16" font-weight="600" fill="#5fd4ff" text-anchor="end">window 1</text>
+<line x1="123.3" y1="690" x2="230" y2="690" stroke="#ffb057" stroke-width="12" stroke-linecap="round"/>
+<text x="176.7" y="720" font-size="16" font-weight="600" fill="#ffb057" text-anchor="middle">door 1</text>
+<path d="M358 256.7L358 476.7L510 450" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round" opacity=".8"/>
+<path d="M358 256.7L456.7 363.3L510 450" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round" opacity=".8"/>
+<path d="M358 256.7L456.7 310L510 450" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round" opacity=".8"/>
+<path d="M358 256.7L163.3 310L176.7 650" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="3 7" stroke-linecap="round" opacity=".8"/>
+<path d="M358 256.7L456.7 310L510 450" fill="none" stroke="#7dffa8" stroke-width="6" stroke-linejoin="round" />
+<circle cx="456.7" cy="310" r="15" fill="#7dffa8"/>
+<text x="456.7" y="316" font-size="18" font-weight="700" fill="#04121f" text-anchor="middle">1</text>
+<circle cx="163.3" cy="310" r="15" fill="#ffffff"/>
+<text x="163.3" y="316" font-size="18" font-weight="700" fill="#04121f" text-anchor="middle">2</text>
+<circle cx="456.7" cy="310" r="15" fill="#ffffff"/>
+<text x="456.7" y="316" font-size="18" font-weight="700" fill="#04121f" text-anchor="middle">3</text>
+<circle cx="456.7" cy="363.3" r="15" fill="#ffffff"/>
+<text x="456.7" y="369.3" font-size="18" font-weight="700" fill="#04121f" text-anchor="middle">5</text>
+<circle cx="358" cy="476.7" r="15" fill="#ffffff"/>
+<text x="358" y="482.7" font-size="18" font-weight="700" fill="#04121f" text-anchor="middle">6</text>
+<text x="946" y="150" font-size="17" font-weight="600" fill="#ffc46b" text-anchor="end">loud</text>
+<text x="1020" y="150" font-size="17" font-weight="600" fill="#7fdcff" text-anchor="end">silent</text>
+<rect x="596" y="162" width="444" height="68" rx="12" fill="#0f3a35" stroke="#7dffa8" stroke-width="2"/>
+<text x="614" y="196" font-size="21" font-weight="700" fill="#7dffa8" text-anchor="start">1</text>
+<text x="640" y="196" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Roll off the bed</text>
+<text x="946" y="196" font-size="22" font-weight="700" fill="#7dffa8" text-anchor="end">100%</text>
+<text x="1020" y="196" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="220" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">then 1.1 m to window 1</text>
+<text x="614" y="274" font-size="21" font-weight="700" fill="#cfe2f7" text-anchor="start">2</text>
+<text x="640" y="274" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Climb over him</text>
+<text x="946" y="274" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">100%</text>
+<text x="1020" y="274" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="298" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">then 2.6 m to door 1</text>
+<text x="614" y="352" font-size="21" font-weight="700" fill="#cfe2f7" text-anchor="start">3</text>
+<text x="640" y="352" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Throw the blanket off</text>
+<text x="946" y="352" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">97%</text>
+<text x="1020" y="352" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="376" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">then 1.1 m to window 1</text>
+<text x="614" y="430" font-size="21" font-weight="700" fill="#cfe2f7" text-anchor="start">4</text>
+<text x="640" y="430" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Hold her breath</text>
+<text x="946" y="430" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">56%</text>
+<text x="1020" y="430" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="454" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">still in bed</text>
+<text x="614" y="508" font-size="21" font-weight="700" fill="#cfe2f7" text-anchor="start">5</text>
+<text x="640" y="508" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Jump up, blanket and all</text>
+<text x="946" y="508" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">49%</text>
+<text x="1020" y="508" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="532" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">then 0.8 m to window 1</text>
+<text x="614" y="586" font-size="21" font-weight="700" fill="#cfe2f7" text-anchor="start">6</text>
+<text x="640" y="586" font-size="20" font-weight="600" fill="#ffffff" text-anchor="start">Crawl out at the feet</text>
+<text x="946" y="586" font-size="22" font-weight="700" fill="#ffffff" text-anchor="end">33%</text>
+<text x="1020" y="586" font-size="22" font-weight="700" fill="#ff5c93" text-anchor="end">10%</text>
+<text x="640" y="610" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">then 1.2 m to window 1</text>
+<text x="614" y="690" font-size="16" font-weight="400" fill="#cfe2f7" text-anchor="start">% of nights she gets out without one breath of it</text>
+</svg>
