@@ -383,8 +383,8 @@ function noHint() {
 }
 
 // ---------- dragging
-box.addEventListener("touchstart", (e) => {
-  if (ready && e.touches.length === 1 && under(e.touches[0]).kind !== "room") e.preventDefault();
+box.addEventListener("touchstart", (e) => { // a finger on the furniture must not scroll the page
+  if (ready && e.touches.length === 1 && (drag ?? under(e.touches[0])).kind !== "room") e.preventDefault();
 }, { passive: false });
 box.addEventListener("pointerdown", (e) => {
   if (!ready || e.button) return;
